@@ -55,6 +55,19 @@ body:
         - Not sure
     validations:
       required: true
+      
+  - type: dropdown
+    id: other-platform-english
+    attributes:
+      label: Is there an English version on another platform?
+      description: "For example an official PS4, Switch, PC, PSP or PS3 release"
+      options:
+        - "No, Vita only"
+        - Yes, official English release
+        - Yes, fan translation
+        - Not sure
+    validations:
+      required: true
 
   - type: checkboxes
     id: checks
