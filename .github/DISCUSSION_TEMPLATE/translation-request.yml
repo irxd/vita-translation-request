@@ -1,5 +1,5 @@
 title: "[Request] "
-labels: []
+labels: ["Requested"]
 body:
   - type: markdown
     attributes:
