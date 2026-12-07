@@ -50,9 +50,11 @@ body:
     attributes:
       label: Does a translation already exist?
       options:
-        - No
+        - "No"
         - Partial translation
         - Not sure
+    validations:
+      required: true
 
   - type: checkboxes
     id: checks
