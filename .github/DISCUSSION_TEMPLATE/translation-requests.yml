@@ -1,0 +1,65 @@
+title: "[Request] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before posting:** search existing requests and upvote instead of making a duplicate.
+        No requests for ROMs, downloads or piracy links.
+
+  - type: input
+    id: game-title
+    attributes:
+      label: Game title (English and original)
+      placeholder: "Example: Game Name / ゲーム名"
+    validations:
+      required: true
+
+  - type: input
+    id: title-id
+    attributes:
+      label: Title ID
+      description: "Region code, for example PCSG00000"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Original language
+      options:
+        - Japanese
+        - Chinese
+        - Korean
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: text-amount
+    attributes:
+      label: Rough amount of text
+      options:
+        - Small (short game, few menus)
+        - Medium (some story or dialogue)
+        - Large (RPG or visual novel)
+        - Not sure
+
+  - type: dropdown
+    id: existing
+    attributes:
+      label: Does a translation already exist?
+      options:
+        - No
+        - Partial translation
+        - Not sure
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched and this game hasn't been requested yet
+          required: true
+        - label: I understand this is not a request for game downloads
+          required: true
